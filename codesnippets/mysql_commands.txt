@@ -1,0 +1,4 @@
+sudo mysql_secure_installation
+mysql -u root -p
+SHOW DATABASES;
+EXIT;
