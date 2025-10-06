@@ -1,1 +1,1 @@
-GitHub Repository URL: https://github.com/<your-username>/lamp-project
+GitHub Repository URL: https://github.com/Munyat/lamp_devops_aws_implementation
